@@ -1,0 +1,42 @@
+/* File: style.css */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+}
+
+.container {
+    width: 300px;
+    padding: 16px;
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 100px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+}
+
+.button-borrow {
+    background-color: black;
+    color: orange;
+}
+
+.button-lend {
+    background-color: black;
+    color: lime;
+}
+
+.button-ecosys {
+    background-color: black;
+    color: white;
+}

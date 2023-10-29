@@ -1,0 +1,106 @@
+
+
+/* Login page */
+
+.login-form {
+  width: 300px;
+  margin: 0 auto;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+
+.login-form button {
+  background-color: #000;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Landing page */
+
+.landing-page {
+  width: 100%;
+  height: 100vh;
+  background-color: #fff;
+}
+
+.landing-page h1 {
+  font-size: 30px;
+  text-align: center;
+}
+
+.landing-page p {
+  font-size: 16px;
+  text-align: center;
+}
+
+.landing-page button {
+  background-color: #000;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* About page */
+.about-page {
+  width: 100%;
+  height: 100vh;
+  background-color: #fff;
+}
+.about-page h1 {
+  font-size: 30px;
+  text-align: center;
+}
+.about-page p {
+  font-size: 16px;
+  text-align: center;
+}
+.about-page button {
+  background-color: #000;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+/* Contact page */
+.contact-page {
+  width: 100%;
+  height: 100vh;
+  background-color: #fff;
+}
+.contact-page h1 {
+  font-size: 30px;
+  text-align: center;
+}
+.contact-page p {
+  font-size: 16px;
+  text-align: center;
+}
+.contact-page button {
+  background-color: #000;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background-color: #f2f2f2;
+  padding: 20px;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+
+

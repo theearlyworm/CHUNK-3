@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Eco</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <style>
+    .ecosystem-container {
+      background-color: #303030;
+      color: black;
+      font-family: Helvetica Narrow;
+      font-size: 12pt;
+      border: 2px solid #2FDF00;
+      position: fixed;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      width: 30%;
+      overflow-y: auto;
+    }
+
+    .ecosystem-container h1 {
+      font-size: 18pt;
+      font-weight: bold;
+      color: black;
+      text-shadow: 0 0 10px #FFFF00;
+    }
+
+    .ecosystem-meters {
+      position: fixed;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 70%;
+      overflow-y: auto;
+    }
+
+    .ecosystem-meters .meter {
+      width: 100%;
+      height: 30px;
+      background-color: #FFFFFF;
+      border: 1px solid #303030;
+    }
+
+    .ecosystem-meters .meter .meter-progress {
+      width: 0%;
+      height: 100%;
+      background-color: #008000;
+    }
+
+    .ecosystem-right-container {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      width: 30%;
+      height: 200px;
+      background-color: #98FB98;
+      border: 2px solid #2FDF00;
+    }
+
+    .ecosystem-right-container .button-container {
+      width: 33%;
+      float: left;
+      text-align: center;
+    }
+
+    .ecosystem-right-container .button-container button {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: Helvetica;
+      font-size: 12pt;
+      width: 100%;
+      height: 100%;
+      border: none;
+      cursor: pointer;
+    }
+
+    .ecosystem-right-container .button-container button:hover {
+      background-color: #2FDF00;
+    }
+
+    .ecosystem-right-container .image-placeholder {
+      width: 100%;
+      height: 100%;
+      background-color: #FFFFFF;
+    }
+  </style>
+</head>
+<body>
+  <div class="ecosystem-container">
+    <h1>Ecosystem Health</h1>
+
+    <div class="ecosystem-meters">
+      <div class="meter">
+        <div class="meter-progress"></div>
+      </div>
+      <div class="meter">
+        <div class="meter-progress"></div>
+      </div>
+      <div class="meter">
+        <div class="meter-progress"></div>
+      </div>
+    </div>
+
+    <div class="ecosystem-right-container">
+      <div class="button-container">
+        <button>Lend</button>
+      </div>
+      <div class="button-container">
+        <button>Borrow</button>
+      </div>
+      <div class="button-container">
+        <button>Trade</button>
+      </div>
+      <div class="image-placeholder"></div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap's min.js" integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
+</body>
+</html>
+
+<script>
+  const ecosystemMeters = document.querySelectorAll('.ecosystem-meters .meter');
+  const ecosystemRightContainer = document.querySelector('.ecosystem-right-container');
+  const ecosystemRightButtonContainer = ecosystemRightContainer.querySelector('.button-container');
+  const ecosystemRightImagePlaceholder = ecosystemRightContainer.querySelector('.image-placeholder');
+  const ecosystemRightButtons = ecosystemRightButtonContainer.querySelectorAll('button');
+  const ecosystemRightImages = ['image1.jpg', 'image2.jpg', 'image3.jpg'];
+  let ecosystemRightImageIndex = 0;
+  let ecosystemRightButtonIndex = 0;
+  let ecosystemRightButtonInterval;
+  let ecosystemRightButtonIntervalId;
+  let ecosystemRightButtonIntervalId2;
+  let ecosystemRightButtonIntervalId3;
+  let ecosystemRightButtonIntervalId4;
+  let ecosystemRightButtonIntervalId5;
+
+  function updateEcosystemMeters() {
+    const ecosystemMetersProgress = (ecosystemMeters[ecosystemRightButtonIndex].querySelector('.meter-progress') || {}).offsetWidth;
+    const ecosystemMetersWidth = ecosystemMeters[ecosystemRightButtonIndex].offsetWidth;
+    const ecosystemMetersProgressPerc = (ecosystemMetersProgress / ecosystemMetersWidth) * 100;
+    ecosystemMeters[ecosystemRightButtonIndex].querySelector('.meter-progress').style.width = `${
+      ecosystemMetersProgressPerc
+    }%`;
+    ecosystemMeters[ecosystemRightButtonIndex].querySelector('.meter-progress').style.backgroundColor = 'green';
+    ecosystemMeters[ecosystemRightButtonIndex].querySelector('.meter-progress').style.transition = 'width 0.5s ease-in-out';
+    ecosystemMeters[ecosystemRightButtonIndex].querySelector('.meter-progress').style.transitionDelay = '0.5s';
+    ecosystemMeters[ecosystemRightButtonIndex].querySelector('.meter-progress').style.transitionDuration = '0.5s';
+    ecosystemMeters[ecosystemRightButtonIndex].querySelector('.meter-progress').style.transitionTimingFunction = 'ease-in-out';
+    ecosystemMeters[ecosystemRightButtonIndex].querySelector('.meter-progress').style.transitionDelay = '0.5s';
+    

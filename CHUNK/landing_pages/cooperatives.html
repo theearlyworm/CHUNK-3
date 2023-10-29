@@ -1,0 +1,81 @@
+
+
+const cooperativeInfoContainer = document.querySelector('.cooperative-info-container');
+const cooperativeInfoCloseButton = document.querySelector('.cooperative-info-close-button');
+
+// Set a 5-minute interval between events.
+const cooperativeInfoInterval = setInterval(() => {
+  // Generate a random number between 1 and 3.
+  const randomNumber = Math.floor(Math.random() * 3) + 1;
+
+  // Generate a random cooperative based on the random number.
+  let cooperative;
+  if (randomNumber === 1) {
+    cooperative = 'Cooperative 1';
+  } else if (randomNumber === 2) {
+    cooperative = 'Cooperative 2';
+  } else if (randomNumber === 3) {
+    cooperative = 'Cooperative 3';
+  }
+
+  // Display the cooperative information.
+  cooperativeInfoContainer.innerHTML = `
+const interval = 5 * 60 * 1000; // milliseconds
+
+// Create a function to slide down the container.
+function slideDownContainer() {
+  cooperativeInfoContainer.style.display = 'block';
+  cooperativeInfoContainer.style.opacity = '1';
+  cooperativeInfoContainer.style.transform = 'translateY(0)';
+  setTimeout(() => {
+    cooperativeInfoContainer.style.transform = 'translateY(-100%)';
+  }, 500);
+}
+
+// Animate the container to slide down from the top of the page on the left side.
+  cooperativeInfoContainer.style.top = '0';
+  cooperativeInfoContainer.style.left = '0';
+
+  // Pause for 1 second before sliding the container off the page.
+  setTimeout(() => {
+    // Animate the container to slide off the page.
+    cooperativeInfoContainer.style.top = '-100%';
+    cooperativeInfoContainer.style.left = '-100%';
+
+    // Hide the container after it has slid off the page.
+    cooperativeInfoContainer.style.display = 'none';
+  }, 1000); // milliseconds
+}
+
+// Create a function to close the container and prohibit it from appearing again in the future.
+
+function closeContainer() {cooperativeInfoContainer.style.display = 'none';
+
+  // Set a cookie to prevent the container from appearing again.
+  document.cookie = 'cooperativeInfoContainerClosed=true; expires=Thu, 19 Apr 2024 12:00:00 UTC; path=/';
+}
+
+// Add a listener to the close button to close the container.
+cooperativeInfoCloseButton.addEventListener('click', closeContainer);
+
+// Start the interval to slide down the container.
+setInterval(slideDownContainer, interval);
+
+<button onclick="slideDownContainer()">Show Cooperative Info</button>
+  <div class="cooperative-info-container" style="display: none;">
+    <div class="cooperative-info-close-button" onclick="closeContainer()">X</div>
+    <p>Cooperative Info</p>
+  </div>
+  <script>
+    // Check if the container has already been closed.
+    if (document.cookie.indexOf('cooperativeInfoContainerClosed=true') === -1) {
+      slideDownContainer();
+    }
+    
+    // Add a listener to the close button to close the container.
+    const cooperativeInfoCloseButton = document.querySelector('.cooperative-info-close-button');
+    cooperativeInfoCloseButton.addEventListener('click', closeContainer);
+  </script>
+  
+  <!-- Language: <|html|> -->
+<!-- Path: CHUNK/landing_pages/cooperatives.html -->
